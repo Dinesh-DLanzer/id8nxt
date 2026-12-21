@@ -1,0 +1,31 @@
+name: fieldnote
+description: "Offline-first field visit logging."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.14.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  get: ^4.7.3
+  hive_ce: ^2.25.1
+  hive_ce_flutter: ^2.6.2
+  intl: ^0.20.3
+  material_ui: ^1.14.0
+  uuid: ^4.7.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/fonts/OFL.txt
+  fonts:
+    - family: Roboto
+      fonts:
+        - asset: assets/fonts/Roboto-Variable.ttf
